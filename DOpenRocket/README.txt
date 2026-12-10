@@ -1,3 +1,5 @@
+This is a rocket flight sim. It's pretty similar to some of the other free ones you can find online. The main reason I made this was because I thought it sounded cool, but I also wanted to learn a bit more about how those programs look under the hood.  
+
 This program uses Barrowman's equations, and as a result assumes subsonic flight and as small AoA's for its flight modeling
 
 If you choose to use a motor of very high impulse, such as some of the one's in the "motors" file, the model will become less accurate
