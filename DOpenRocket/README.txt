@@ -7,7 +7,16 @@ Open "main" and run to use program. To change motor file, follow instructions on
 
 Some assumptions and what they mean:
 
-Avionics bay   - There's an avionics bay that weighs 1.5kg inside the nosecone. Feel free to change this weight as you want. I especially recommend this for smaller rockets and motors of lesser thrust & impulse, as the rocket won't take off if its weight is greater than the peak thrust of the motor
+Avionics bay   - There's an avionics bay that weighs 1.5kg inside the nosecone. Feel free to change this weight as you want. I especially recommend this for smaller rockets and motors of lesser thrust & impulse, for reasons listed below
+
+
+Rocket doesn't move until thrust exceeds weight  - In real life, the rocket might move around on the launchpad before liftoff in real life, especially if peak thrust is relatively close to the rocket's weight
+
+
+Sim stops at apogee  - There's no descent phase as of right now, maybe I'll add that in later
+
+
+Flight is 1D  - Model doesn't take wind into account at any point in flight. This won't mean much anyways until you start getting to very high alt.
 
 
 Body tube lift  - Included in Barrowman, but means that real drag is slightly greater than modelled value
@@ -25,15 +34,6 @@ No drag from launch lugs & rail buttons          |
 No interference drag                             |
 
 Blunt fin leading edge   - Leading edge of fin isn't very aerodynamically efficient, therefore, assuming your actual rocket has the fins' leading edge rounded, you can expect the Cp to move forward slightly
-
-
-Flight is 1D  - Model doesn't take wind into account at any point in flight. This won't mean much anyways until you start getting to very high alt.
-
-
-Rocket doesn't move until thrust exceeds weight  - In real life, the rocket might move around on the launchpad before liftoff in real life, especially if peak thrust is relatively close to the rocket's weight
-
-
-Sim stops at apogee  - There's no descent faze as of right now, maybe I'll add that in later
 
 
 This list is not exhaustive 
